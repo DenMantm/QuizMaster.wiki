@@ -1,0 +1,1 @@
+![Flow chart](http://kamil-lasecki.ddns.net/web/Quizz_it_flowchart.jpg)
