@@ -35,4 +35,4 @@ _shuffleAnswers_ - this will decide if the answers will appear in random order o
 
 _picture_ - an optional url to the picture can appear zero or more times in question if present pictures will be displayed under the question's text
 
-_answer_ - one of the answers to the question it's attribute status will point if the answer is right or not. Each question needs at least one `status="right"` if more than one is present question answers should be presented as check boxes as opposite to radio buttons.
+_answers_ - list of answer / correct items were an answer is a text of the answer and correct is Boolean sating rather this answer should be considered as correct one. Each question needs at least one `correct=true`, however if more than one of these is present for question, an answers should be presented as check boxes as opposite to radio buttons.
