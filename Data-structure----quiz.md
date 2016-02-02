@@ -3,7 +3,7 @@ var mongoose = require('mongoose');
 var Schema = mongose.Schema;
 
 var subQuestions = {
-		text: String,
+	questionText: String,
         picture: String,
         answers: [subAnswers]
 	};
@@ -39,7 +39,7 @@ var quizSchema = new Schema({
 _shuffleAnswers_ - this will decide if the answers will appear in random order or not (if true user must be worn to avoid answers like "all above" or "none of the above")
 
 ### Question:
-*text* - an actual text of question (must be populated)
+*questionText* - an actual text of question (must be populated)
 
 _picture_ - an optional url to the picture can appear zero or more times in question if present pictures will be displayed under the question's text
 
