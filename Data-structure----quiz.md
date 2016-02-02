@@ -1,20 +1,23 @@
-<quiz>
-
- 	<settings>
- 		<name>string</name>
- 		<qID>int or 'all'</qID>
- 		<qNumber>int</qNumber>
- 		<shuffleQuestion>boolen</shuffleQuestion>
- 		<shuffleAnswers>boolen</shuffleAnswers>
- 		<design>string</design>
- 	</settings>
- 	<question>
- 		<text>string</text>
- 		<picture>url</picture>
- 		<answer status="right/wrong">string</answer>
- 		<answer status="right/wrong">string</answer>
- 	</question>
-</quiz>
+```javascript
+var quizSchema = new Schema({
+	settings: {
+		name: String,
+		qID: Number,
+		qNumber: Number,
+		shuffleQuestion: Boolean,
+		shuffleAnswers: Boolean,
+		design: String
+	},
+	questions{
+		text: String,
+		picture: String,
+		answers: {
+			answer: String,
+			correct: Boolean
+		}		
+	}
+});
+```
 
 ### settings:
 *name* - user friendly quiz name.
