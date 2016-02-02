@@ -2,24 +2,28 @@
 var mongoose = require('mongoose');
 var Schema = mongose.Schema;
 
-var quizSchema = new Schema({
-	settings: {
-		name: String,
-		qID: Number,
-		description: String,
-		qNumber: Number,
-		shuffleQuestion: Boolean,
-		shuffleAnswers: Boolean,
-		design: String
-	},
-	questions{
+var subQuestions = {
 		text: String,
-		picture: String,
-		answers: {
-			answer: String,
-			correct: Boolean
-		}		
-	}
+        picture: String,
+        answers: [subAnswers]
+	};
+	
+var subAnswers = {
+    answer: String,
+    correct: Boolean
+};
+
+var quizSchema = new Schema({
+    settings: {
+        name: String,
+        qID: Number,
+        description: String,
+        qNumber: Number,
+        shuffleQuestion: Boolean,
+        shuffleAnswers: Boolean,
+        design: String,
+		questions = [subQuestions]
+    }
 });
 ```
 
