@@ -1,7 +1,9 @@
 <quiz>
 
  	<settings>
- 		<qNumber>int or 'all'</qNumber>
+ 		<name>string</name>
+ 		<qID>int or 'all'</qID>
+ 		<qNumber>int</qNumber>
  		<shuffleQuestion>boolen</shuffleQuestion>
  		<shuffleAnswers>boolen</shuffleAnswers>
  		<design>string</design>
@@ -15,6 +17,10 @@
 </quiz>
 
 ### settings:
+*name* - user friendly quiz name.
+
+*qID* - quiz ID used to link users against their quizzes.
+
 *qNumber* - will set a number of questions displayed to the user if string "all" all available questions will be presented to the user.
 
 *shuffleQuestion* -this setting is only available if `qNumber ="all"` and will decide if questions will be displayed in random order if setting is true or in order of appearing in db if false.
