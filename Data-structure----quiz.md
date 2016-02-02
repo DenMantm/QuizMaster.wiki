@@ -6,6 +6,7 @@ var quizSchema = new Schema({
 	settings: {
 		name: String,
 		qID: Number,
+		description: String,
 		qNumber: Number,
 		shuffleQuestion: Boolean,
 		shuffleAnswers: Boolean,
