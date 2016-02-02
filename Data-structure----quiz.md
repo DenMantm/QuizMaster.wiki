@@ -1,4 +1,7 @@
 ```javascript
+var mongoose = require('mongoose');
+var Schema = mongose.Schema;
+
 var quizSchema = new Schema({
 	settings: {
 		name: String,
