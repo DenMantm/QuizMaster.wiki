@@ -1,23 +1,36 @@
-1) Create 3 mock-up quizzes using a data structure provided.
+1) Create data model for quizzes and users.
 
-2) Create 3 mock-up users using data structure provided.
+**Milestone**: Data models finished
 
-3) Create the mock-up page with navigation buttons only.
+2) Create the mock-up page with navigation buttons only.
 
-4) Create a page able to display quiz using database entry or file if unable to enter data directly to the DB using 
-query or other straight forward technique.
+3) Create the routing for POST and get /newquiz
 
-5) Create a page able to display user data using database entry or file if unable to enter data directly to the DB using query or other straight forward technique.
+4) Create the page able to populate database with new quiz entity.
 
-6) Create a page to change settings of existing mocked-up quizzes.
+5) Create the page to display quizzes.
 
-7) Create a page to change settings of existing mocked-up users.
+**Milestone**: Creating new quizzes available
 
-8) Create the page to add the new questions to existing mock-up quizzes.
+6) Create the routing for POST and get /userdetails
 
-9) Create the page to create new quiz.
+7) Create the page able to update database with user details.
+
+8) Create the page to display user details.
+
+**Milestone**: Editing user's details available
+
+9) Create the routing for POST and get /addquestion
+
+10) Create the page able to update database quiz by adding a new questions to it.
+
+11) Create the page to display quiz's questions.
+
+**Milestone**: Facility to add questions to the quizzes created
 
 > Up until this point all users should have access to all quizzes or only to quizzes they have created.
 
-10) Create facility for users to be able to assign to the quiz created by the other users.
+12) Create Facility to create private or public quizzes/
+
+13) Create facility for users to be able to assign to the quiz created by the other users.
 
