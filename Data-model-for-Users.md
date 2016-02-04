@@ -1,3 +1,4 @@
+'''
 var userSchema = mongoose.Schema({
     local            : {
         email        : String,
@@ -11,3 +12,4 @@ var userSchema = mongoose.Schema({
         myQuizzes: [{quizID: String}]
     }
 });
+'''
