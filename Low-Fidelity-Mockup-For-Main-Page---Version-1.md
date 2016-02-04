@@ -1,1 +1,1 @@
-![My Unicorn](https://github.com/DenMantm/QuizMaster/blob/master/mockups/LF_main_mock1.PNG)
+![Mock1](https://github.com/DenMantm/QuizMaster/blob/master/mockups/LF_main_mock1.PNG)
